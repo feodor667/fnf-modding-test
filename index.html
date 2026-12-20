@@ -1,0 +1,70 @@
+<!DOCTYPE html><html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>FNF Engine Modding Test v2.1 FIXED</title><link rel="stylesheet" href="css/style.css"></head><body><div class="app"><div class="logo">
+<h1>FNF ENGINE MODDING TEST</h1>
+<p>Проверь свои знания FNF-движков и моддинга</p>
+</div><section id="setup" class="card"><h2 class="title">🎮 Выбери движок</h2>
+<p class="desc">Сначала выбери конкретный FNF Engine.</p><div class="engine-grid" id="engines"></div><div class="settings"><div class="setting">
+<label>📦 Версия движка</label>
+<select id="version"></select>
+</div><div class="setting">
+<label>🧠 Сложность</label>
+<select id="difficulty">
+<option value="easy">Новичок</option>
+<option value="medium" selected>Средний</option>
+<option value="hard">Продвинутый</option>
+<option value="expert">Разработчик</option>
+</select>
+</div><div class="setting">
+<label>❓ Вопросов</label>
+<select id="count">
+<option value="10">10</option>
+<option value="15" selected>15</option>
+<option value="20">20</option>
+<option value="30">30</option>
+</select>
+</div></div><h2 class="title" style="margin-top:25px">🧪 Тип теста</h2><div class="modes"><div class="mode active" data-mode="modding">
+<h3>🎨 Моддинг</h3>
+<p>Создание песен, персонажей, charts, скриптов и ресурсов.</p>
+</div><div class="mode" data-mode="engine">
+<h3>⚙️ Движок</h3>
+<p>Исходный код, Haxe, системы движка и разработка функций.</p>
+</div><div class="mode" data-mode="mixed">
+<h3>🧠 Смешанный</h3>
+<p>Всё сразу.</p>
+</div><div class="mode" data-mode="random">
+<h3>🎲 Random</h3>
+<p>Случайные вопросы из доступной базы.</p>
+</div></div><button class="start" id="start">🚀 НАЧАТЬ ТЕСТ</button>
+
+<div class="history">
+<h3>📊 История</h3>
+<div id="historyList"></div>
+</div></section><section id="quiz" class="card hidden"><div class="top">
+<div class="info" id="info"></div>
+<div class="score">⭐ <span id="score">0</span></div>
+</div><div class="progress">
+<div class="progressbar" id="progress"></div>
+</div><div class="qnum" id="qnum"></div>
+<div class="question" id="question"></div><div class="answers" id="answers"></div><div class="feedback" id="feedback"></div><button class="next" id="next">Следующий вопрос →</button>
+
+</section><section id="result" class="card result hidden"><h2>🏁 ТЕСТ ЗАВЕРШЁН</h2><div class="circle">
+<div class="percent" id="percent">0%</div>
+<small id="fraction">0 / 0</small>
+</div><div class="rank" id="rank"></div><p class="verdict" id="verdict"></p><div class="stats"><div class="stat">
+<b id="correct">0</b>
+<span>Правильных</span>
+</div><div class="stat">
+<b id="wrong">0</b>
+<span>Ошибок</span>
+</div><div class="stat">
+<b id="points">0</b>
+<span>Баллов</span>
+</div></div><div class="achievement" id="achievement"></div><button class="start" id="restart">🔄 ПРОЙТИ СНОВА</button>
+<button class="secondary" id="backToSetup">⚙️ ИЗМЕНИТЬ НАСТРОЙКИ</button>
+
+</section></div>
+<script type="module" src="js/main.js"></script>
+</body></html>
